@@ -2,7 +2,7 @@ const App = () => {
 
   
   const correctEmail = "test@gmail.com";
-  const correctPassword = "1234";
+  const correctPassword = "12345";
   const fullName = "Abenezer Amanuel";
 
   
